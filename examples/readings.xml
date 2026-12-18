@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<readings>
+  <meter unit="A1" area_m2="60" previous_kwh="1500" current_kwh="1620"/>
+  <meter unit="A2" area_m2="80" previous_kwh="900" current_kwh="1080"/>
+  <meter unit="B1" area_m2="70" previous_kwh="2110" current_kwh="2110"/>
+  <meter unit="B2" area_m2="90" previous_kwh="1730" current_kwh="1930"/>
+</readings>
